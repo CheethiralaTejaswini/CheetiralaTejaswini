@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Pushpitha Ram
+# 👋 Hello, I'm Cheethirala Tejaswini
 
 🎓 B.Tech Information Technology Student  
 💡 Aspiring Software Developer  
